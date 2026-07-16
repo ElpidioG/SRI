@@ -1,0 +1,9 @@
+#DivLogin h3 {
+  color: var(--accent-100);
+}
+
+#DivLogin {
+  width: 100%;
+  color: var(--ink);
+  text-align: center;
+}

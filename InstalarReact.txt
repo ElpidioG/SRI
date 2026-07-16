@@ -1,0 +1,10 @@
+1- Ingresar a esta página: https://create-react-app.dev/
+
+2- Crear primera aplicacion ejecutando esto codigo en la terminal de VS CODE:  npx create-react-app my-app
+
+3- Movernos a la carpeta creada: cd my-app
+
+4- Iniciar aplicación: npm start
+
+
+

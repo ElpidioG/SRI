@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash('/c/Program Files \\(x86\\)/Microsoft/Edge/Application/msedge.exe' --headless=new --disable-gpu --no-sandbox '--screenshot=C:\\\\Users\\\\guill\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\c--Users-guill-Documents-GitHub-Proyecto-Final-React\\\\efe43826-60aa-45c2-be0f-4bfdf24454f8\\\\scratchpad\\\\login.png' --window-size=1440,1000 --virtual-time-budget=5000 http://localhost:3000/Login/)",
+      "Bash('/c/Program Files \\(x86\\)/Microsoft/Edge/Application/msedge.exe' --headless=new --disable-gpu --no-sandbox '--screenshot=C:\\\\Users\\\\guill\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\c--Users-guill-Documents-GitHub-Proyecto-Final-React\\\\efe43826-60aa-45c2-be0f-4bfdf24454f8\\\\scratchpad\\\\contact.png' --window-size=1440,1000 --virtual-time-budget=5000 http://localhost:3000)",
+      "Bash('/c/Program Files \\(x86\\)/Microsoft/Edge/Application/msedge.exe' --headless=new --disable-gpu --no-sandbox '--screenshot=C:\\\\Users\\\\guill\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\c--Users-guill-Documents-GitHub-Proyecto-Final-React\\\\efe43826-60aa-45c2-be0f-4bfdf24454f8\\\\scratchpad\\\\mobile.png' --window-size=390,844 --virtual-time-budget=5000 http://localhost:3000)"
+    ]
+  }
+}

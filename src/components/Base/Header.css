@@ -1,0 +1,131 @@
+#divHeader {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  width: 100vw;
+  min-height: 15vh;
+  overflow: visible;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 0.75rem 3vw;
+  background: linear-gradient(120deg, rgba(23, 15, 10, 0.92), rgba(58, 36, 22, 0.88));
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--glass-border);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.35);
+}
+
+#HeaderTitulo {
+  width: auto;
+  flex: 0 1 auto;
+  color: var(--accent-200);
+  font-weight: 600;
+  text-align: left;
+  height: auto;
+  padding: 0;
+  font-size: clamp(1rem, 1.4vw, 1.5rem);
+  margin: 0;
+}
+
+#divHeader nav {
+  text-align: left;
+  width: auto;
+  flex: 1 1 auto;
+  margin-left: 0;
+}
+
+ul {
+  list-style-type: none;
+  height: auto;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+li {
+  margin: 0;
+  position: relative;
+}
+
+a {
+  position: relative;
+  display: inline-block;
+  color: var(--ink);
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 500;
+  padding: 0.4rem 0.6rem;
+  transition: color var(--transition-fast);
+}
+
+a::after {
+  content: "";
+  position: absolute;
+  left: 0.6rem;
+  right: 0.6rem;
+  bottom: 0.15rem;
+  height: 2px;
+  background: linear-gradient(90deg, var(--accent-300), var(--accent-200));
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform var(--transition-fast);
+}
+
+a:hover {
+  color: var(--accent-200);
+  text-decoration: none;
+  cursor: pointer;
+}
+a:hover::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
+#contact {
+  margin: 0;
+  padding: 0.55rem 1.5rem;
+  font-size: 0.85rem;
+}
+
+@media (max-width: 768px) {
+  #divHeader {
+    height: auto;
+    padding: 1rem 4vw;
+    justify-content: center;
+  }
+
+  #HeaderTitulo {
+    width: 100%;
+    text-align: center;
+    font-size: 1.1rem;
+  }
+
+  #divHeader nav {
+    width: 100%;
+    margin-left: 0;
+    text-align: center;
+  }
+
+  ul {
+    justify-content: center;
+    row-gap: 0.5rem;
+  }
+
+  li {
+    margin: 0.25rem 0.4rem;
+  }
+
+  a {
+    font-size: 1rem;
+  }
+
+  #contact {
+    margin-left: 0;
+    font-size: 0.9rem;
+  }
+}

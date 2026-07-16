@@ -1,0 +1,43 @@
+#FormContacto span {
+  display: block;
+  margin: 1rem 0;
+  text-align: left;
+}
+#FormContacto label {
+  display: block;
+  font-weight: 600;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  color: var(--accent-200);
+  margin-bottom: 0.35rem;
+}
+
+#ImgContact {
+  height: auto;
+  width: 40%;
+  float: right;
+  margin-top: 0;
+  margin-left: 1.5rem;
+  border-radius: var(--radius-md);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.45), 0 0 0 1px var(--glass-border);
+}
+
+#DivContact {
+  width: 55%;
+  float: left;
+}
+
+@media (max-width: 768px) {
+  #DivContact {
+    width: 100%;
+    float: none;
+  }
+
+  #ImgContact {
+    width: 100%;
+    float: none;
+    margin-top: 1.5rem;
+    margin-left: 0;
+  }
+}

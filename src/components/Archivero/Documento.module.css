@@ -1,0 +1,112 @@
+.Documento {
+  display: flex;
+  gap: 1.25rem;
+  margin: 0;
+  padding: 1.25rem;
+  background: linear-gradient(135deg, rgba(150, 105, 74, 0.35), rgba(23, 15, 10, 0.55));
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--shadow-soft);
+  border-radius: var(--radius-lg);
+  color: var(--ink);
+  width: 100%;
+  box-sizing: border-box;
+  align-self: stretch;
+  transition: transform 220ms ease, box-shadow 220ms ease, border-color 220ms ease;
+}
+.Documento:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.5);
+  border-color: var(--accent-300);
+}
+
+.SpanIzquierdo {
+  text-align: justify;
+  display: block;
+  flex: 1 1 auto;
+}
+.SpanDerecha {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  flex: 0 0 auto;
+  border-left: 1px solid var(--glass-border);
+  padding-left: 1rem;
+}
+
+.SpanDerecha p {
+  width: 13vw;
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--ink-muted);
+}
+
+.Documento h2 {
+  font-size: 1.05rem;
+  width: auto;
+  margin: 0 0 0.35rem;
+  color: var(--accent-100);
+}
+
+.Documento h3 {
+  color: var(--accent-300);
+  margin: 0 0 0.5rem;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.Documento a {
+  display: inline-block;
+  margin-top: 0.5rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--bg-950);
+  background: linear-gradient(135deg, var(--accent-200), var(--accent-300));
+  padding: 0.4rem 1rem;
+  border-radius: 999px;
+  text-decoration: none;
+}
+.Documento a::after {
+  display: none;
+}
+.Documento a:hover {
+  background: linear-gradient(135deg, var(--accent-300), var(--accent-500));
+  color: var(--bg-950);
+}
+
+#ImgDoc {
+  width: 15vw;
+  height: 25vh;
+  object-fit: cover;
+  border-radius: var(--radius-md);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+  flex: 0 0 auto;
+  margin-right: 0;
+}
+
+@media (max-width: 768px) {
+  .Documento {
+    flex-direction: column;
+  }
+
+  .SpanDerecha {
+    border-left: none;
+    padding-left: 0;
+    border-top: 1px solid var(--glass-border);
+    padding-top: 0.75rem;
+  }
+
+  #ImgDoc {
+    width: 100%;
+    height: auto;
+    max-height: 220px;
+  }
+
+  .Documento h2 {
+    width: 100%;
+    font-size: 1.1rem;
+  }
+
+  .SpanDerecha p {
+    width: 100%;
+  }
+}

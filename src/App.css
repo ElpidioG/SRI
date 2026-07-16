@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+  --bg-950: #170f0a;
+  --bg-900: #26170f;
+  --bg-800: #3a2416;
+  --bg-700: #4a2f1d;
+  --accent-700: #6b4429;
+  --accent-600: #7F5539;
+  --accent-500: #96694a;
+  --accent-400: #B08968;
+  --accent-300: #DDB892;
+  --accent-200: #E6CCB2;
+  --accent-100: #F5E6D3;
+  --ink: #f5ede4;
+  --ink-muted: rgba(245, 237, 228, 0.72);
+  --glass-border: rgba(230, 204, 178, 0.2);
+  --shadow-soft: 0 10px 40px rgba(0, 0, 0, 0.4);
+  --shadow-inset: inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  --radius-lg: 20px;
+  --radius-md: 14px;
+  --radius-sm: 10px;
+  --font-body: 'Montserrat', sans-serif;
+  --transition-fast: 180ms ease;
+}
+
+body {
+  min-height: 100vh;
+  background-color: var(--bg-950);
+  background-image:
+    url("data:image/svg+xml;charset=UTF-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.35'/%3E%3C/svg%3E"),
+    radial-gradient(circle at 12% 18%, rgba(150, 105, 74, 0.4), transparent 42%),
+    radial-gradient(circle at 88% 8%, rgba(221, 184, 146, 0.16), transparent 45%),
+    radial-gradient(circle at 50% 108%, rgba(107, 68, 41, 0.45), transparent 55%),
+    linear-gradient(165deg, #170f0a 0%, #26170f 40%, #3a2416 75%, #4a2f1d 100%);
+  background-size: 180px 180px, auto, auto, auto, auto;
+  background-repeat: repeat, no-repeat, no-repeat, no-repeat, no-repeat;
+  background-attachment: fixed, fixed, fixed, fixed, fixed;
+  background-blend-mode: overlay, normal, normal, normal, normal;
+}
+
+* {
+  font-family: var(--font-body);
+  overflow-x: hidden;
+  overflow-y: hidden;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-body);
+  font-weight: 700;
+  letter-spacing: -0.3px;
+}
+
+h3 {
+  font-weight: 600;
+  letter-spacing: -0.1px;
+}
+
+input, select, textarea {
+  font-family: var(--font-body);
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid var(--glass-border);
+  color: var(--ink);
+  border-radius: var(--radius-sm);
+  padding: 0.5rem 0.75rem;
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast), background var(--transition-fast);
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: var(--ink-muted);
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: var(--accent-200);
+  background: rgba(255, 255, 255, 0.12);
+  box-shadow: 0 0 0 3px rgba(230, 204, 178, 0.25);
+}
+
+input[type="radio"] {
+  width: auto;
+  accent-color: var(--accent-300);
+  cursor: pointer;
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator {
+  filter: invert(1);
+  cursor: pointer;
+}
+
+.TextBox {
+  width: 100%;
+}
+
+button {
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  cursor: pointer;
+  background: linear-gradient(135deg, var(--accent-600), var(--accent-700));
+  border: 1px solid var(--glass-border);
+  color: var(--ink);
+  padding: 0.75rem 2rem;
+  border-radius: 999px;
+  transition: transform var(--transition-fast), background var(--transition-fast), color var(--transition-fast);
+}
+
+button:focus-visible {
+  outline: 2px solid var(--accent-200);
+  outline-offset: 2px;
+}
+
+button:hover,
+button:active {
+  background: linear-gradient(135deg, var(--accent-200), var(--accent-300));
+  color: var(--bg-900);
+  transform: translateY(-2px);
+}

@@ -1,0 +1,104 @@
+.contenedor {
+  overflow: visible;
+  color: var(--ink);
+  text-align: center;
+  min-height: 81vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1rem;
+}
+.contenedorRegistro {
+  overflow: visible;
+  color: var(--ink);
+  text-align: center;
+  padding: 0.5rem 0 1rem;
+}
+.headerRegistro {
+  color: var(--accent-100);
+  position: relative;
+  text-align: center;
+  font-size: 1.6rem;
+  margin: 0 0 1rem;
+}
+.Formulario {
+  background: linear-gradient(160deg, rgba(58, 36, 22, 0.65), rgba(23, 15, 10, 0.75));
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  width: 30vw;
+  min-width: 300px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--shadow-soft), var(--shadow-inset);
+}
+
+.FormularioRegistro {
+  width: 100%;
+  max-width: 420px;
+  margin: 0 auto;
+}
+.control {
+  margin: 0.9rem 0;
+  text-align: center;
+  position: relative;
+  display: block;
+}
+
+.control label {
+  display: block;
+  font-weight: 600;
+  font-size: 0.85rem;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+  color: var(--accent-200);
+  padding-bottom: 0.4rem;
+}
+
+.control input,
+.control select {
+  display: block;
+  width: 100%;
+  font: inherit;
+  padding: 0.6rem 0.8rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--glass-border);
+  background: rgba(255, 255, 255, 0.07);
+  color: var(--ink);
+  text-align: center;
+  margin: 0 auto;
+}
+
+.control input:focus,
+.control select:focus {
+  outline: none;
+  border-color: var(--accent-200);
+  background: rgba(255, 255, 255, 0.12);
+  box-shadow: 0 0 0 3px rgba(230, 204, 178, 0.22);
+}
+
+.control select option {
+  color: #1b120c;
+}
+
+.button {
+  margin-bottom: 0.5rem;
+}
+
+@media (max-width: 768px) {
+  .contenedor {
+    min-height: auto;
+    padding-bottom: 2rem;
+  }
+
+  .Formulario {
+    width: 92%;
+    min-width: 0;
+  }
+
+  .control label {
+    font-size: 0.8rem;
+  }
+}

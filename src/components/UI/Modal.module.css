@@ -1,0 +1,68 @@
+.backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  z-index: 45;
+  background: rgba(10, 6, 4, 0.65);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+}
+
+.modal {
+  position: fixed;
+  top: 10vh;
+  left: 5%;
+  width: 90%;
+  max-height: 85vh;
+  overflow-y: auto;
+  background: linear-gradient(160deg, rgba(58, 36, 22, 0.94), rgba(23, 15, 10, 0.97));
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  color: var(--ink);
+  padding: 1.5rem 1.5rem 2rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--glass-border);
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.55), var(--shadow-inset);
+  z-index: 50;
+  animation: slide-down 300ms ease-out forwards;
+}
+
+.content {
+  display: flow-root;
+}
+
+.modal::-webkit-scrollbar {
+  width: 8px;
+}
+.modal::-webkit-scrollbar-thumb {
+  background: linear-gradient(to bottom, var(--accent-300), var(--accent-600));
+  border-radius: 4px;
+}
+
+@media (min-width: 768px) {
+  .modal {
+    width: 46vw;
+    left: calc(50% - 23vw);
+  }
+}
+
+@media (max-width: 767px) {
+  .modal {
+    top: 5vh;
+    max-height: 90vh;
+    overflow-y: auto;
+  }
+}
+
+@keyframes slide-down {
+  from {
+    opacity: 0;
+    transform: translateY(-3rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
