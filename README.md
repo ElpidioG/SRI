@@ -4,11 +4,17 @@
 
 The front end of a document platform (SRI is short for *Sistema de Recuperación de Información*, information retrieval system). You can sign up, log in, upload articles and browse the catalog by topic. The interface is in Spanish.
 
+![SRI home page](docs/home.png)
+
+![SRI archive with search, filters and word statistics](docs/archive.png)
+
 ## Features
 
 - Sign-up and login forms
 - Upload articles with title, topic, subtopic, date, cover image and link
-- Browse the archive and filter documents by topic
+- Browse the archive and filter documents by topic or date
+- Keyword search that counts how many times the word appears across documents
+- Word statistics for each document: total words, distinct words and the most repeated word
 - Contact form and shared modal component
 - Sample documents load from mock data, so the demo works without a backend
 
